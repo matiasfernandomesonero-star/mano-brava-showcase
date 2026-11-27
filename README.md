@@ -24,10 +24,13 @@ Recorrés el mapa de la Argentina jugando al Truco contra rivales inspirados en 
 
 ## 🖼️ Capturas
 
-*Próximamente: Ushuaia (El Orejudo) y Malvinas, las escenas de referencia del juego.*
+<img src="img/mano-brava-mesa.jpg" width="720" alt="Mesa de Truco contra El Cura sin Cabeza"/>
 
-<!-- <img src="img/ushuaia.png" width="640"/> -->
-<!-- <img src="img/malvinas.png" width="640"/> -->
+| Presentación del rival | Diálogo antes de la partida |
+|---|---|
+| <img src="img/mano-brava-presentacion.jpg" width="360" alt="Ficha del rival"/> | <img src="img/mano-brava-dialogo.jpg" width="360" alt="Diálogo con el rival"/> |
+
+*San Luis — El Cura sin Cabeza. Su maña: si le mentís con un truco y le ganás, la mano siguiente jugás a ciegas.*
 
 ## 🗺️ Roadmap
 
